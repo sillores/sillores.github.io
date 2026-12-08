@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>ত্রিবেণীর নাম ত্রিবেণী কেন? | Silhouette Lores</title><style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+}
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #1e1e1e;
+  border-bottom: 1px solid #333;
+}
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+header p {
+  font-size: 1rem;
+  color: #bbb;
+}
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+.photo-card {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.photo-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.15);
+}
+.photo-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+.photo-info {
+  padding: 1rem;
+}
+.photo-info h3 {
+  margin: 0 0 0.5rem;
+  color: #e0e0e0;
+}
+.photo-info p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #1e1e1e;
+  border-top: 1px solid #333;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+footer a {
+  color: #ffb347;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+.link {
+  color: #bac977;
+}
+
+.img-placeholder {
+    width: 100%;
+    height: 200px;
+    background: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+    color: #555;
+  }
+  .spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #ccc;
+  border-top: 4px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.image-container {
+  position: relative; /* watermark anchors to the image area */
+  display: block;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-container .watermark {
+  position: absolute;
+  bottom: 20px;
+  right: 10px;
+  opacity: 0.6;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: rgba(0,0,0,0.3);
+  padding: 3px 6px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.site-header {
+  padding: 20px 40px;
+  color: #f8f8f8;
+  border-bottom: 1px solid #444;
+}
+
+.header-flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.site-logo-block {
+  max-height: 160px;
+  width: auto;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  flex-shrink: 0;
+  margin-top: 10px;     /* space below top edge */
+  margin-left: 10px;    /* space from left edge */
+}
+
+.header-text {
+  flex-grow: 1;
+}
+
+.site-title {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  color: #f8f8f8;
+}
+
+.header-text p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.header-flex {
+  align-items: center; /* instead of flex-start */
+}
+
+@media (max-width: 768px) {
+  .header-flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .site-logo-block {
+    margin: 0 auto 15px auto;
+    max-height: 140px;
+  }
+
+  .header-text {
+    align-items: center;
+  }
+
+  .site-title {
+    font-size: 2rem;
+  }
+
+  .header-text p {
+    font-size: 0.95rem;
+  }
+}
+
+/* --- Mini carousel inside cards --- */
+.carousel-inner {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-slide {
+  display: none;
+}
+
+.carousel-slide.active {
+  display: block;
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.3);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 50%;
+}
+
+.carousel-btn:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+
+
+/* --- Centered top menu under header --- */
+.top-menu {
+  text-align: center;
+  margin-top: 0.6rem;
+}
+
+.top-menu .nav-link {
+  color: #ffb347;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05rem;
+  margin: 0 1rem;
+  transition: color 0.3s ease;
+}
+
+.top-menu .nav-link:hover {
+  color: #fff;
+}
+
+.archive-link {
+  color: #ffb347;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.archive-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.carousel-dots { display:flex; gap:6px; justify-content:center; margin:8px 0 0; }
+.carousel-dot { width:8px; height:8px; border-radius:50%; background:#666; border:none; cursor:pointer; }
+.carousel-dot.active { background:#ffb347; }
+
+
+
+
+/* --- Coming Soon card (subtle + centered) --- */
+.coming-soon { position: relative; overflow: hidden; }
+.coming-soon img {
+  width: 100%; height: auto; display: block;
+  filter: blur(8px) grayscale(20%);
+  transform: scale(1.04);
+}
+.coming-badge {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: rgba(255,255,255,.6);           /* more transparent */
+  text-shadow: 0 2px 10px rgba(0,0,0,.45);
+  font-size: clamp(14px, 4.5vw, 30px);   /* smaller */
+  pointer-events: none;
+}
+.comingsoon-card .photo-info em { color: #bbb; }
+
+
+
+.header-text p a.link {
+  margin: 0 4px;
+  white-space: nowrap;
+}
+
+
+main{max-width:980px;margin:auto;padding:24px} .chapter{background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:clamp(16px,4vw,36px);margin:24px 0;line-height:1.75} h2{color:#ffb347;margin-top:0;font-size:1.65rem} h3{color:#e0e0e0;margin-top:1.8em} a{color:#bac977;overflow-wrap:anywhere} .table-wrap{overflow-x:auto} table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem} th,td{padding:10px 12px;border-bottom:1px solid #444;text-align:left;vertical-align:top} th{background:#292929;color:#ffb347} figure{margin:24px 0;background:#121212;border:1px solid #444;border-radius:12px;padding:14px} svg{width:100%;height:auto;display:block} figcaption{font-size:.88rem;color:#bbb;margin-top:12px} .ref{color:#ffb347} blockquote{border-left:3px solid #bac977;padding-left:16px;color:#ddd} .top-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:10px} .top-menu .nav-link{margin:0} .kicker{letter-spacing:2px;text-transform:uppercase;color:#bac977} @media print{body,.chapter,figure,header,footer{background:white!important;color:#222!important} h2,h3,a,figcaption{color:#222!important} svg text{fill:#222} .chapter{border:0;padding:0} figure,table{break-inside:avoid} .top-menu{display:none} }
+main{max-width:820px;padding:clamp(16px,4vw,36px);line-height:1.8;font-size:1.06rem} main section{margin:0 0 42px;scroll-margin-top:20px} .summary{background:#1a1a1a;border:1px solid #444;border-left:4px solid #bac977;padding:20px 26px;border-radius:12px} .summary p{margin-bottom:0} h2{font-size:clamp(1.4rem,3.5vw,1.85rem);line-height:1.3;margin:1.5em 0 .7em} .summary h2{margin-top:0} .small,.citations,.sources{font-size:.88rem;color:#bbb} .citations a{text-decoration:none} .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}.stats div{background:#1e1e1e;border:1px solid #333;border-radius:12px;padding:15px}.stats strong{display:block;color:#ffb347;font-size:1.5rem}.stats span{font-size:.85rem;color:#bbb}.sources li{margin:.6em 0}.maplinks{font-size:.9rem}.site-title{max-width:850px;margin:10px auto;line-height:1.2}.deck{max-width:700px;margin:12px auto} @media print{.summary,.stats div{background:white;color:#222}.stats strong,.stats span,.small,.sources{color:#222}}
+body{font-family:"Noto Sans Bengali","Nirmala UI","Vrinda","Segoe UI",sans-serif;line-height:1.85} svg text{font-family:"Noto Sans Bengali","Nirmala UI","Vrinda",sans-serif} </style></head><body><header class="site-header"><p class="kicker">Silhouette Lores · বাংলার ঐতিহ্য</p><h1 class="site-title">ত্রিবেণীর নাম ত্রিবেণী কেন?</h1><p lang="bn">ত্রিবেণী, মুক্তবেণী এবং হারিয়ে যাওয়া নদীর ইতিহাস</p><p class="deck">তিন নদী, এক বিস্মৃত যমুনা আর একসময়ের সমৃদ্ধ বন্দরের গল্প।</p><p>পড়তে প্রায় ৬ মিনিট · ইতিহাস ও ভূগোল</p><nav class="top-menu"><a class="nav-link" href="#name">নামের উৎস</a><a class="nav-link" href="#today">নদীগুলি</a><a class="nav-link" href="#saraswati">সরস্বতী</a><a class="nav-link" href="#jamuna">যমুনার ইতিহাস</a><a class="nav-link" href="#survives">আজকের যমুনা</a><a class="nav-link" href="#sources">তথ্যসূত্র</a></nav></header><main>
+<section class="summary"><h2>একনজরে (TL;DR)</h2><p>ত্রিবেণী মানে তিনটি নদীর ধারা। একসময় গঙ্গা দক্ষিণে বয়ে যেত, আর তার থেকে পশ্চিমে সরস্বতী ও পূর্বে বাংলার যমুনা বেরিয়ে যেত। প্রয়াগরাজে নদীর মিলন ঘটে, কিন্তু ত্রিবেণীতে ধারাগুলি আলাদা হয়ে যেত বলেই এর নাম <em>মুক্তবেণী</em> । সরস্বতীর তীরে একদিন গড়ে উঠেছিল সপ্তগ্রামের সমৃদ্ধ বন্দর; আজ সে ক্ষীণ জলধারা। উনিশ শতক থেকে বিশ শতকের গোড়ার মধ্যবর্তী সময়ে যমুনার সঙ্গে গঙ্গার সংযোগ বিচ্ছিন্ন হয়। তবে তার কিছু অংশ আজও খাল ও জলনিকাশি পথ হিসেবে টিকে আছে। কাছেই কুন্তী নদী থাকলেও তার ঐতিহাসিক উৎস দামোদর নদীব্যবস্থা।</p></section>
+<section id="name"><h2>ত্রিবেণীর নাম ত্রিবেণী কেন?</h2>
+<p>আজ হুগলির ত্রিবেণীতে গঙ্গার ঘাটে দাঁড়ালে স্বাভাবিকভাবেই একটা প্রশ্ন মনে আসে—যে তিনটি নদীর নামে এই জনপদ, তারা কোথায়?</p>
+<p>উত্তরটা লুকিয়ে আছে কয়েক শতাব্দী ধরে বদলে যাওয়া নদীর ভূগোলে। আমরা যে নদীকে স্থানীয়ভাবে <strong>গঙ্গা</strong> বলি, ভূগোলের ভাষায় সেটি ভাগীরথী–হুগলি, বৃহত্তর গঙ্গা নদীব্যবস্থার একটি শাখা। একসময় ত্রিবেণীর কাছে গঙ্গা থেকে আরও দুটি নদী বেরিয়ে যেত—পশ্চিম দিকে <strong>সরস্বতী</strong> আর পূর্ব দিকে <strong>যমুনা</strong> । গঙ্গা নিজে দক্ষিণে কলকাতার দিকে বয়ে যেত।</p>
+<p>আশ্চর্যের বিষয় হল, এই যমুনা কিন্তু প্রয়াগরাজে গঙ্গার সঙ্গে মিশে যাওয়া হিমালয়ের যমুনা নয়। বাংলার নিজস্ব একটি যমুনা নদী ছিল। পুরোনো নথিতে তাকে কাঁচরাপাড়া খাল নামেও চিহ্নিত করা হয়েছে। গঙ্গার সঙ্গে তার আদি সংযোগ আজ আর নেই, যদিও আরও পূর্বে নদীটির কিছু অংশ টিকে আছে। অন্যদিকে সরস্বতী আজ অত্যন্ত সংকীর্ণ জলধারায় পরিণত হয়েছে।</p>
+<p>নামটির উৎস সংস্কৃত ভাষায়: <em>ত্রি</em> মানে তিন এবং <em>বেণী</em> মানে বিনুনি। <strong>Imperial Gazetteer of India (1908)</strong> গ্রন্থে এই তিন নদীর সঙ্গে নামটির সম্পর্ক উল্লেখ করা হয়েছে। <strong>University of Calcutta publication (1966)</strong> প্রকাশনায় ১৯১২ সালের হুগলি জেলা গেজেটিয়ারের উল্লেখ করে নামের ব্যুৎপত্তি ও নদীগুলির পৃথক হয়ে যাওয়ার কথা স্পষ্ট করা হয়েছে। <strong>State of Environment Report – West Bengal (2016)</strong> রিপোর্টেও তিনটি ঐতিহাসিক নদীধারার উল্লেখ আছে। তবে ঠিক কবে জনপদটির এই নাম হয়েছিল, তা জানা যায় না। <span class="citations"><a href="#ref1">[1]</a> <a href="#ref2">[2]</a> <a href="#ref5">[5]</a></span></p>
+<h2>মুক্তবেণী কেন, যুক্তবেণী নয় কেন?</h2><p>প্রয়াগরাজে গঙ্গা ও হিমালয়ের যমুনা বাস্তবে মিলিত হয়েছে। হিন্দু ধর্মীয় বিশ্বাসে অদৃশ্য সরস্বতী সেখানে তৃতীয় পবিত্র নদী। এই মিলনকে বলা হয় <strong>যুক্তবেণী</strong>, অর্থাৎ বাঁধা বিনুনি। বাংলার ত্রিবেণীতে উল্টো ঘটনা ঘটেছিল—নদীর ধারাগুলি পৃথক হয়ে যেত। তাই নাম <strong>মুক্তবেণী</strong>, অর্থাৎ খুলে যাওয়া বিনুনি।</p>
+<figure><svg aria-label="Figure 2. Conceptual comparison. *Saraswati at Prayagraj is a sacred river of religious tradition, not a third visible surface river." role="img" viewbox="0 0 700 320" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow31" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><text fill="#eee" font-size="20" text-anchor="middle" x="175" y="25">প্রয়াগরাজ — যুক্তবেণী</text><text fill="#eee" font-size="20" text-anchor="middle" x="525" y="25">ত্রিবেণী — মুক্তবেণী</text><path d="M55 80 Q55 135 175 175" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M175 80 V175" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M295 80 Q295 135 175 175" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-dasharray="7 6" stroke-linecap="round" stroke-width="6"></path><path d="M175 175 V245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 80 V145" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 145 Q405 170 405 245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 145 V245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 145 Q645 170 645 245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><text fill="#eee" font-size="15" text-anchor="middle" x="55" y="65">যমুনা</text><text fill="#eee" font-size="15" text-anchor="middle" x="175" y="65">গঙ্গা</text><text fill="#eee" font-size="15" text-anchor="middle" x="295" y="65">সরস্বতী*</text><text fill="#eee" font-size="15" text-anchor="middle" x="525" y="65">গঙ্গা</text><text fill="#eee" font-size="15" text-anchor="middle" x="175" y="270">গঙ্গা</text><text fill="#eee" font-size="15" text-anchor="middle" x="405" y="270">সরস্বতী</text><text fill="#eee" font-size="15" text-anchor="middle" x="525" y="270">গঙ্গা</text><text fill="#eee" font-size="15" text-anchor="middle" x="645" y="270">যমুনা</text><text fill="#eee" font-size="15" text-anchor="middle" x="175" y="300">নদীর মিলন</text><text fill="#eee" font-size="15" text-anchor="middle" x="525" y="300">নদীর বিচ্ছেদ</text><path d="M350 10 V310" stroke="#444"></path></svg><figcaption>চিত্র ১। ধারণামূলক তুলনা। *প্রয়াগরাজের সরস্বতী ধর্মীয় বিশ্বাসের অংশ, দৃশ্যমান তৃতীয় নদী নয়।</figcaption></figure>
+<p>ভূগোলবিদ কল্যাণ রুদ্র তাঁর <em>Palaeochannels and Wetlands of the Southern Deltaic West Bengal</em> (২০১১) গবেষণায় এই পার্থক্য আলোচনা করেছেন। <em>Indian Antiquary</em> (১৯২১) গ্রন্থে বাংলার নদীগুলির নাম প্রয়াগের পবিত্র নদীগুলির অনুকরণে রাখা হয়ে থাকতে পারে বলে আলোচনা করা হয়েছে। এটি একটি ব্যাখ্যা, নামকরণের প্রত্যক্ষ প্রমাণ নয়। <span class="citations"><a href="#ref3">[3]</a> <a href="#ref4">[4]</a> <a href="#ref5">[5]</a> <a href="#ref7">[7]</a></span></p></section>
+<section id="today"><h2>আজ কী কী নদী দেখা যায়?</h2><p>আজও গঙ্গাই এখানকার প্রধান নদী। ত্রিবেণীর শ্মশানঘাটের কাছে পশ্চিম তীর থেকে সরস্বতী বেরিয়েছে; তার ঐতিহাসিক গতিপথ সাঁকরাইলের কাছে আবার গঙ্গায় মিশেছে। যমুনার পুরোনো উৎস ছিল বিপরীত তীরে, চর যদুবাটির কাছে কাঁচরাপাড়ার দিকে। দুটি শাখা ঠিক একই বিন্দু থেকে বেরিয়েছিল, এমন নয়।</p>
+<p>এ ছাড়াও রয়েছে <strong>কুন্তী নদী</strong>, যা ত্রিবেণীর উত্তরে কুন্তীঘাটের কাছে গঙ্গায় মিশেছে। তাহলে কি কুন্তীই তৃতীয় নদী? ঐতিহাসিক নথি তা বলছে না। <em>Imperial Gazetteer of India</em>গ্রন্থের চতুর্থ খণ্ডে কুন্তীর উৎস হিসেবে বর্ধমানের সালিমাবাদের কাছে দামোদরের একটি পুরোনো শাখার উল্লেখ রয়েছে। গতিপথে তার নাম কানা নদী ও মগরা খালও ছিল। সরস্বতী ও যমুনার বিপরীতে কুন্তী গঙ্গা থেকে বেরিয়ে যায় না, বরং গঙ্গায় <em>মিশে যায়</em> । বর্তমানে দামোদরের সঙ্গে তার আদি জলসংযোগ সক্রিয় কি না, তা নিশ্চিত করা যায়নি। <span class="citations"><a href="#ref5">[5]</a> <a href="#ref6">[6]</a> <a href="#ref8">[8]</a> <a href="#ref9">[9]</a> <a href="#ref10">[10]</a> <a href="#ref11">[11]</a></span></p>
+<figure><svg aria-label="Figure 2. Historical river network, schematic and not to scale. Green indicates Kunti entering Ganga; dashed blue indicates the lost Jamuna connection. Locations are approximate, not independently surveyed." role="img" viewbox="0 0 700 320" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow23" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><path d="M350 25 Q380 100 350 155 Q320 220 350 290" fill="none" marker-end="url(#arrow23)" stroke="#69b8e8" stroke-linecap="round" stroke-width="15"></path><path d="M40 65 Q180 65 360 85" fill="none" stroke="#83c9a0" stroke-linecap="round" stroke-width="7"></path><path d="M355 140 Q500 145 650 210" fill="none" marker-end="url(#arrow23)" stroke="#69b8e8" stroke-dasharray="8 7" stroke-linecap="round" stroke-width="6"></path><path d="M340 190 Q180 220 45 275" fill="none" marker-end="url(#arrow23)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><text fill="#eee" font-size="15" text-anchor="middle" x="350" y="18">গঙ্গা</text><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="45">কুন্তী (দামোদর থেকে)</text><text fill="#eee" font-size="15" text-anchor="middle" x="445" y="78">কুন্তীঘাট</text><text fill="#eee" font-size="15" text-anchor="middle" x="470" y="125">চর যদুবাটি</text><text fill="#eee" font-size="15" text-anchor="middle" x="580" y="165">যমুনা (বিচ্ছিন্ন মুখ)</text><text fill="#eee" font-size="15" text-anchor="middle" x="590" y="240">ইছামতীর দিকে</text><text fill="#eee" font-size="15" text-anchor="middle" x="275" y="180">ত্রিবেণী</text><text fill="#eee" font-size="15" text-anchor="middle" x="140" y="235">সরস্বতী</text><text fill="#eee" font-size="15" text-anchor="middle" x="140" y="300">সপ্তগ্রামের দিকে</text><text fill="#eee" font-size="15" text-anchor="middle" x="440" y="290">কলকাতার দিকে</text><text fill="#eee" font-size="15" text-anchor="middle" x="660" y="30">উত্তর ↑</text></svg><figcaption>চিত্র ২। ঐতিহাসিক নদীব্যবস্থার ধারণামূলক চিত্র, মাপ অনুযায়ী নয়। সবুজ রেখা গঙ্গায় কুন্তীর প্রবেশ এবং নীল ছিন্নরেখা যমুনার হারানো সংযোগ বোঝায়। অবস্থানগুলি আনুমানিক।</figcaption></figure>
+<div class="maplinks"><a href="https://www.google.com/maps?q=23.019333,88.415389">কুন্তীর মোহনা</a> · <a href="https://www.google.com/maps?q=22.983111,88.401500">সরস্বতীর উৎস</a> · <a href="https://www.google.com/maps?q=22.990568,88.409563">যমুনার পুরোনো উৎস</a></div>
+<p class="small">অবস্থানগুলি আনুমানিক, জরিপ করা স্থানাঙ্ক নয়। উত্তর ২৪ পরগনার প্রাকৃতিক ঐতিহ্য সংক্রান্ত রিপোর্টের ২.৭ অংশে পুরোনো শাখামুখগুলির চিহ্নিত উপগ্রহচিত্র রয়েছে। <span class="citations"><a href="#ref6">[6]</a></span></p></section>
+<section id="saraswati"><h2>যখন সরস্বতীর বুকে চলত বাংলার বাণিজ্য</h2><p>আজকের সরু সরস্বতী দেখে কল্পনা করা কঠিন যে একদিন এই নদীর তীরেই ছিল আন্তর্জাতিক বন্দর। তার নাম <strong>সপ্তগ্রাম বা সাতগাঁও</strong>। ত্রয়োদশ থেকে ষোড়শ শতকের মধ্যে এই নদীপথে বাণিজ্য করতেন বহু ব্যবসায়ী। পর্তুগিজ বণিকেরা বন্দরটিকে বলতেন <em>Porto Pequeno</em>, অর্থাৎ ছোট বন্দর।</p>
+<p>গঙ্গার শাখানদী মানেই সরস্বতী ছোট ছিল, এমন নয়। একসময় বাণিজ্যিক নৌচলাচলের উপযোগী জলপ্রবাহ ছিল তার। তবে ষোড়শ শতকের মাঝামাঝি থেকেই নাব্যতার সমস্যা দেখা দেয়। বড় জাহাজগুলি আরও ভাটিতে নোঙর করত বলে জানা যায়; ছোট নৌকায় পণ্য পৌঁছত সপ্তগ্রামে। পলি জমা ও নদীর গতিপথ বদলের ফলে বন্দরের পতন ঘটে এবং বাণিজ্য ক্রমে হুগলির দিকে সরে যায়।</p>
+<p>আবদুল মোতলেব শেখের ২০২০ সালের গবেষণাপত্র <em>The Port Town of Satgaon</em>, যা প্রকাশিত হয়েছিল <em>International Journal of Maritime History</em>পত্রিকায়, এই সমৃদ্ধি ও পতনের ইতিহাস বিশ্লেষণ করেছে। জেমস রেনেলের <em>Memoir of a Map of Hindoostan</em> (১৭৮৮) গ্রন্থেও ষোড়শ শতকের বাণিজ্যের বিবরণ রয়েছে, যা পরবর্তী ভূগোল গবেষণায় আলোচিত হয়েছে। মধ্যযুগে নদীর সঠিক প্রস্থ ও গভীরতা অবশ্য অনিশ্চিত। <span class="citations"><a href="#ref12">[12]</a> <a href="#ref14">[14]</a></span></p></section>
+<section id="jamuna"><h2>বিস্মৃত যমুনা: কবে হারাল গঙ্গার সঙ্গে সংযোগ?</h2><p>বাংলার যমুনার অস্তিত্বের প্রমাণ শুধু ত্রিবেণীর নামেই সীমাবদ্ধ নয়। প্রত্নতাত্ত্বিক গ্রন্থ <strong>Satgaon and Tribeni</strong>, যা ইন্দিরা গান্ধী ন্যাশনাল সেন্টার ফর দ্য আর্টসের সংগ্রহে রয়েছে, যমুনাকে কাঁচরাপাড়া খাল নামে চিহ্নিত করেছে। ত্রিবেণীর বিপরীতে একটি দ্বীপের দক্ষিণ প্রান্তের মুখোমুখি, গঙ্গার পূর্ব তীরে ছিল তার পুরোনো উৎস। নদীটি চারঘাটের কাছে ইছামতীর দিকে বিস্তৃত ছিল।</p>
+<p>সবচেয়ে গুরুত্বপূর্ণ প্রমাণ পাওয়া যায় কল্যাণ রুদ্রের ২০১৪ সালের <em>Geomorphology</em> পত্রিকায় প্রকাশিত গবেষণাপত্র <em>Changing River Courses in the Western Part of the Ganga–Brahmaputra Delta</em>নিয়ে পরবর্তী বৈজ্ঞানিক আলোচনায়। তার ৩.৪.৩ অংশে পুরোনো জরিপের তুলনা করে যমুনার সংযোগ বিচ্ছিন্ন হওয়ার ইতিহাস তুলে ধরা হয়েছে। <span class="citations"><a href="#ref13">[13]</a> <a href="#ref14">[14]</a></span></p>
+<div class="table-wrap"><table><tr><th>সময়কাল</th><th>প্রমাণ</th></tr><tr><td>প্রায় ১৪৯৫</td><td>বিপ্রদাস পিপিলাইয়ের <em>মনসামঙ্গল</em>—পরবর্তী অববাহিকা গবেষণায় উদ্ধৃত এই কাব্যে মধ্যযুগের নদীভূগোলের সঙ্গে যমুনার সম্পর্ক পাওয়া যায়।</td></tr><tr><td>১৭৬৭–১৭৭৪</td><td>জেমস রেনেলের জরিপে ইতিমধ্যেই ক্ষীণ হয়ে আসা নদীধারার উল্লেখ।</td></tr><tr><td>১৮৪৯–১৮৫৫</td><td>Atlas of India, মানচিত্র ১২১: আলোচিত গবেষণায় চিহ্নিত সংযোগের শেষ মানচিত্রগত প্রমাণ।</td></tr><tr><td>১৯১৭–১৯১৮</td><td>Survey of India, মানচিত্র 79A08: আদি সংযোগ আর নেই।</td></tr><tr><td>২০১৯–২০২৩</td><td>আধুনিক রিপোর্টে ক্ষয়প্রাপ্ত নদী ও হারানো শাখামুখের বিবরণ।</td></tr></table></div>
+<figure><svg aria-label="Figure 3. Conceptual reconstruction of Jamuna’s deterioration, not a reproduction of historical survey maps." role="img" viewbox="0 0 700 320" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow74" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><g transform="translate(0,0)"><text fill="#eee" font-size="19" text-anchor="middle" x="115" y="25">অতীতে</text><path d="M65 55 Q90 115 65 170 Q40 220 65 260" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><text fill="#eee" font-size="13" text-anchor="middle" x="40" y="45">গঙ্গা</text><text fill="#eee" font-size="13" text-anchor="middle" x="165" y="120">যমুনা</text><path d="M70 145 Q145 150 205 220" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="9"></path><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="295">সংযুক্ত নদী</text></g><g transform="translate(233,0)"><text fill="#eee" font-size="19" text-anchor="middle" x="115" y="25">১৭৬৭–১৮৫৫</text><path d="M65 55 Q90 115 65 170 Q40 220 65 260" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><text fill="#eee" font-size="13" text-anchor="middle" x="40" y="45">গঙ্গা</text><text fill="#eee" font-size="13" text-anchor="middle" x="165" y="120">যমুনা</text><path d="M70 145 Q145 150 205 220" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="5"></path><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="295">ক্ষীণ নদীধারা</text></g><g transform="translate(466,0)"><text fill="#eee" font-size="19" text-anchor="middle" x="115" y="25">১৯১৮ নাগাদ</text><path d="M65 55 Q90 115 65 170 Q40 220 65 260" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><text fill="#eee" font-size="13" text-anchor="middle" x="40" y="45">গঙ্গা</text><text fill="#eee" font-size="13" text-anchor="middle" x="165" y="120">যমুনা</text><path d="M70 145 Q100 145 120 165" fill="none" stroke="#b5a18b" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="4"></path><path d="M130 175 Q170 190 205 220" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="4"></path><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="295">বিচ্ছিন্ন নদী</text></g></svg><figcaption>চিত্র ৩। যমুনার পরিবর্তনের ধারণামূলক চিত্র; পুরোনো জরিপের মানচিত্রের প্রতিলিপি নয়।</figcaption></figure>
+<p>প্রকাশিত মানচিত্র বিশ্লেষণ অনুযায়ী, ১৮৪৯–১৮৫৫ এবং ১৯১৭–১৯১৮ সালের জরিপের মধ্যবর্তী সময়ে সংযোগ বিচ্ছিন্ন হয়। এটি হারিয়ে যাওয়ার নির্দিষ্ট তারিখ নয়, কিংবা ১৮৫৫ পর্যন্ত নদীটি সম্পূর্ণ নাব্য ছিল তার প্রমাণও নয়। গবেষকেরা এই পরিবর্তনের সঙ্গে গঙ্গার পরিত্যক্ত বাঁক ও বাঁক থেকে তৈরি বাইসার বিলের সম্পর্ক দেখিয়েছেন। যমুনার জন্মের সঠিক সময় অনিশ্চিত। <span class="citations"><a href="#ref14">[14]</a> <a href="#ref15">[15]</a> <a href="#ref16">[16]</a> <a href="#ref17">[17]</a></span></p></section>
+<section id="survives"><h2>যমুনা আজও আছে! কিন্তু জল আসে কোথা থেকে?</h2><p>উৎসের সংযোগ হারালেও পুরো নদীটি মুছে যায়নি। নদিয়া ও উত্তর ২৪ পরগনার কিছু অংশে যমুনা আজ ক্ষয়প্রাপ্ত জলনিকাশি ব্যবস্থা হিসেবে টিকে আছে। কোথাও জলাভূমি, কোথাও মাছের ভেড়ি, কোথাও পলি জমা খাত, আবার কোথাও ইছামতীর দিকে যাওয়া অবশিষ্ট জলধারা।</p>
+<p>ভৌগোলিক গবেষণা <em>Land Form and Channel Characteristics of Jamuna River Basin, West Bengal</em> অনুযায়ী, নদীর ঐতিহাসিক দৈর্ঘ্য ৬০.৫৯ কিলোমিটার; উপরের ১০.৬৯ কিলোমিটার নিষ্ক্রিয় এবং প্রায় ৫০ কিলোমিটার জলনিকাশি পথ অবশিষ্ট। এগুলি গবেষণায় প্রকাশিত হিসাব, নতুন পরিমাপ নয়। <span class="citations"><a href="#ref15">[15]</a></span></p>
+<div class="stats"><div><strong>৬০.৫৯ কিমি</strong><span>ঐতিহাসিক দৈর্ঘ্য</span></div><div><strong>১০.৬৯ কিমি</strong><span>নিষ্ক্রিয় ঊর্ধ্বাংশ</span></div><div><strong>প্রায় ৫০ কিমি</strong><span>অবশিষ্ট জলনিকাশি পথ</span></div></div>
+<p>ত্রিবেণীতে গঙ্গা থেকে সরাসরি জল না পেলেও স্থানীয় বৃষ্টিপাত, আশপাশের জমি থেকে গড়িয়ে আসা জল, নিকাশি এবং বাইসার বিল-সহ সংযুক্ত জলাভূমি থেকে অবশিষ্ট নদীব্যবস্থায় জল আসে। ভাটির নদীব্যবস্থা থেকে জলস্তর বা জোয়ার-ভাটার প্রভাবও সম্ভব। কোন উৎস থেকে কতটা জল আসে, তার পরিমাণ আলোচিত নথিতে নির্ধারিত নয়। তাই গোটা নদীটিকে শুধুই বৃষ্টিনির্ভর বলা ঠিক হবে না।</p>
+<figure><svg aria-label="Figure 4. Conceptual hydrological comparison, not a surveyed representation." role="img" viewbox="0 0 700 335" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow86" markerheight="6" markerwidth="6" orient="auto" refx="5" refy="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><text fill="#eee" font-size="20" text-anchor="middle" x="350" y="22">ঐতিহাসিক নদীব্যবস্থা</text><path d="M70 45 V140" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><path d="M70 90 C180 45 250 135 350 90 S520 60 630 100" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="8"></path><path d="M630 45 V140" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="12"></path><text fill="#eee" font-size="15" text-anchor="middle" x="70" y="38">গঙ্গা</text><text fill="#eee" font-size="15" text-anchor="middle" x="350" y="62">যমুনা</text><text fill="#eee" font-size="15" text-anchor="middle" x="630" y="38">ইছামতী</text><text fill="#eee" font-size="15" text-anchor="middle" x="350" y="140">গঙ্গার সঙ্গে সরাসরি সংযোগ</text><path d="M20 160 H680" stroke="#555"></path><text fill="#eee" font-size="20" text-anchor="middle" x="350" y="190">অবশিষ্ট নদীব্যবস্থা</text><path d="M70 215 V310" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><path d="M80 260 H155" fill="none" stroke="#b5a18b" stroke-dasharray="7 6" stroke-linecap="round" stroke-width="4"></path><ellipse cx="180" cy="260" fill="#69b8e8" rx="22" ry="12"></ellipse><path d="M202 260 C300 300 350 220 450 260 S560 240 630 280" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="4"></path><path d="M630 215 V310" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="12"></path><text fill="#eee" font-size="15" text-anchor="middle" x="70" y="207">গঙ্গা</text><text fill="#eee" font-size="15" text-anchor="middle" x="120" y="290">হারানো উৎস</text><text fill="#eee" font-size="15" text-anchor="middle" x="180" y="240">জলাভূমি</text><text fill="#eee" font-size="15" text-anchor="middle" x="630" y="207">ইছামতী</text><text fill="#eee" font-size="15" text-anchor="middle" x="430" y="310">অবশিষ্ট যমুনা</text><text fill="#eee" font-size="15" text-anchor="middle" x="390" y="210">বৃষ্টি / নিকাশি</text><path d="M320 220 V245" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="2"></path><path d="M390 220 V245" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="2"></path><path d="M460 220 V245" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="2"></path></svg><figcaption>চিত্র ৪। জলপ্রবাহের ধারণামূলক তুলনা; জরিপভিত্তিক মানচিত্র নয়।</figcaption></figure>
+<p>দুটি আধুনিক রিপোর্ট বিশেষভাবে গুরুত্বপূর্ণ। <strong>বিশ্বব্যাংকের ২০১৯ সালের <em>Inventory of Freshwater Resources in the Sundarbans Landscape, Limited to the Part of Landscape Located in India</em></strong> রিপোর্টে দূরসংবেদন প্রযুক্তির মাধ্যমে পুরোনো নদীখাত ও তাদের অবক্ষয়ের বিবরণ রয়েছে। আগের গবেষণা-নোটে ১৫ নম্বর চিত্রটিকে যমুনার পুরোনো উৎসের চিত্র হিসেবে চিহ্নিত করা হয়েছে। <strong>২০২৩ সালের <em>River Restoration in the Indian Sundarbans</em></strong> রিপোর্টের ২.১.২ অংশে স্পষ্ট বলা হয়েছে যে যমুনা গঙ্গা থেকে বিচ্ছিন্ন এবং তার অবশিষ্ট খাত অত্যন্ত সংকীর্ণ। একসময় নদীটি প্রায় ২০০ মিটার চওড়া হয়ে থাকতে পারে বলে অনুমান করা হয়েছে; এটি প্রত্যক্ষ ঐতিহাসিক পরিমাপ নয়। <span class="citations"><a href="#ref16">[16]</a> <a href="#ref17">[17]</a></span></p>
+<p><a href="https://documents1.worldbank.org/curated/en/328371562736987775/pdf/Inventory-of-Freshwater-Resources-in-the-Sundarbans-Landscape-Limited-to-the-part-of-LandscapeLocated-in-India.pdf#page=52">বিশ্বব্যাংকের রিপোর্ট — উপগ্রহচিত্র (PDF পৃষ্ঠা ৫২)</a> · <a href="https://projects.rvo.nl/sites/default/files/rvo_website_content/opendata/iati/PVW/PVW522IN08_01.pdf#page=11">২০২৩ সালের নদী পুনরুদ্ধার রিপোর্ট — অংশ ২.১.২</a></p></section>
+<section id="end"><h2>নদী বদলেছে, নাম রয়ে গেছে</h2><p>ত্রিবেণীর নাম এমন এক ভূগোলের স্মৃতি বহন করে, যা আজ আর আগের রূপে দেখা যায় না। সরস্বতী হারিয়েছে তার পুরোনো প্রবাহ, যমুনা হারিয়েছে গঙ্গার সঙ্গে সংযোগ, আর গঙ্গা আজও দক্ষিণে বয়ে চলেছে। ভূগোল বদলালেও তিনটি নদী এই জনপদের ঐতিহাসিক পরিচয়ের অংশ হয়ে রয়ে গেছে।</p><blockquote lang="bn">ত্রিবেণীর নাম আজও রয়ে গেছে। কিন্তু যে তিনটি নদীকে কেন্দ্র করে সেই নামের উৎপত্তি, সময়ের সঙ্গে বদলে গেছে তাদের ভূগোল।</blockquote></section>
+<section class="sources" id="sources"><h2>তথ্যসূত্র ও আরও পড়ার জন্য</h2><ol><li id="ref1" value="1"><a href="https://www.burmalibrary.org/sites/burmalibrary.org/files/obl/docs21/Imperial_Gazetteer_of_India-Vol.24-1908-tu.pdf#page=31" rel="noopener" target="_blank">Imperial Gazetteer of India, Vol. XXIV (1908), printed p. 25</a></li><li id="ref2" value="2"><a href="https://www.caluniv.ac.in/academic/Linguistics/DJ-Vol-6-1966.pdf#page=297" rel="noopener" target="_blank">University of Calcutta archival publication (1966), PDF p. 297</a></li><li id="ref3" value="3"><a href="https://jainqq.org/booktext/Indian_Antiquary_Vol_50/032542" rel="noopener" target="_blank">The Indian Antiquary, Vol. 50 (1921)</a></li><li id="ref4" value="4"><a href="https://www.scribd.com/document/772426677/Rudra-2011-Palaeochannels-and-Wetlands-of-the-Sn-Deltaic-WB-MKB-Vol" rel="noopener" target="_blank">Kalyan Rudra, Palaeochannels and Wetlands of the Southern Deltaic West Bengal (2011)</a></li><li id="ref5" value="5"><a href="https://www.wbpcb.gov.in/writereaddata/files/SOE_Report_2016_1.pdf#page=69" rel="noopener" target="_blank">State of Environment Report – West Bengal (2016), printed p. 17</a></li><li id="ref6" value="6"><a href="https://gyanganga.ai/admin/fileupload/North%2024%20Parganas%20NH.pdf#page=32" rel="noopener" target="_blank">Natural Heritage Documentation — North 24 Parganas, §2.7, printed p. 15</a></li><li id="ref7" value="7"><a href="https://ora.ox.ac.uk/objects/uuid%3A690a2734-2493-4e1d-b551-d391bec4b0a5/files/md1107c9587a6093fd600427ea96bf399#page=84" rel="noopener" target="_blank">University of Oxford Research Archive, PDF p. 84</a></li><li id="ref8" value="8"><a href="https://bombayhighcourt.gov.in/bhc/libweb/archive/ImperialGazetteerofIndia/ImperialGazofIndiaVol4.pdf#page=111" rel="noopener" target="_blank">Imperial Gazetteer of India, Vol. IV, printed p. 106</a></li><li id="ref9" value="9"><a href="https://www.scribd.com/document/769453156/44369-1961-HOO" rel="noopener" target="_blank">Hooghly District Census Handbook (1961), §6.9</a></li><li id="ref10" value="10"><a href="https://ignca.gov.in/Asi_data/31271.pdf#page=121" rel="noopener" target="_blank">Bengal: Past &amp; Present, printed p. 369</a></li><li id="ref11" value="11"><a href="https://dmm.gov.in/pdfs/DSR/DSR_Hooghly.pdf#page=61" rel="noopener" target="_blank">District Survey Report — Hooghly</a></li><li id="ref12" value="12"><a href="https://doi.org/10.1177/0843871419900618" rel="noopener" target="_blank">Abdul Motleb Shaikh (2020), The Port Town of Satgaon: A Case Study of Its Prosperity and Decline under the Sultanate of Bengal (13th to 16th Century), International Journal of Maritime History 32(1)</a></li><li id="ref13" value="13"><a href="https://ignca.gov.in/Asi_data/31273.pdf#page=30" rel="noopener" target="_blank">Satgaon and Tribeni, IGNCA archive, printed p. 21</a></li><li id="ref14" value="14"><a href="https://www.academia.edu/89413298/Discussion_%CA%BBChanging_river_courses_in_the_western_part_of_the_Ganga_Brahmaputra_delta_by_Kalyan_Rudra_2014_Geomorphology_227_87_100" rel="noopener" target="_blank">Discussion: Changing river courses in the western part of the Ganga–Brahmaputra delta, §3.4.3</a></li><li id="ref15" value="15"><a href="https://www.academia.edu/5891079/LAND_FORM_AND_CHANNEL_CHARACTERISTICS_OF_JAMUNA_RIVER_BASIN_WEST_BENGAL" rel="noopener" target="_blank">Land Form and Channel Characteristics of Jamuna River Basin, West Bengal</a></li><li id="ref16" value="16"><a href="https://documents1.worldbank.org/curated/en/328371562736987775/pdf/Inventory-of-Freshwater-Resources-in-the-Sundarbans-Landscape-Limited-to-the-part-of-LandscapeLocated-in-India.pdf" rel="noopener" target="_blank">World Bank (2019), Inventory of Freshwater Resources in the Sundarbans Landscape, Limited to the Part of Landscape Located in India</a></li><li id="ref17" value="17"><a href="https://projects.rvo.nl/sites/default/files/rvo_website_content/opendata/iati/PVW/PVW522IN08_01.pdf#page=11" rel="noopener" target="_blank">River Restoration in the Indian Sundarbans (13 September 2023), report 11208997-000-ZKS-0002, §2.1.2</a></li></ol><p class="small">গবেষণা সংক্রান্ত দ্রষ্টব্য: এই ব্লগটি আগের গবেষণামূলক নিবন্ধের সংক্ষিপ্ত রূপ। এই সংস্করণের জন্য মূল ঐতিহাসিক মানচিত্র ও সংযুক্ত রিপোর্টগুলি নতুন করে যাচাই করা হয়নি। সংযোগ বিচ্ছিন্ন হওয়ার সময়কাল প্রকাশিত মানচিত্র বিশ্লেষণের ভিত্তিতে দেওয়া হয়েছে। চিত্রগুলি ধারণামূলক, জরিপভিত্তিক নয়। বর্তমান অবস্থার বিবরণ প্রকাশিত গবেষণার ভিত্তিতে, নতুন ক্ষেত্রসমীক্ষার ভিত্তিতে নয়।</p></section></main><footer>Silhouette Lores · <a href="https://www.instagram.com/silhouettelores/">Instagram</a> · <a href="https://www.facebook.com/silhouettelores">Facebook</a> · <a href="https://www.youtube.com/@sillores">YouTube</a></footer></body></html>

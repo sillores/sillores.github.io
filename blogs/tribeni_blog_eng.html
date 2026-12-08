@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Why is Tribeni called Tribeni? | Silhouette Lores</title><style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+}
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #1e1e1e;
+  border-bottom: 1px solid #333;
+}
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+header p {
+  font-size: 1rem;
+  color: #bbb;
+}
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+.photo-card {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.photo-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.15);
+}
+.photo-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+.photo-info {
+  padding: 1rem;
+}
+.photo-info h3 {
+  margin: 0 0 0.5rem;
+  color: #e0e0e0;
+}
+.photo-info p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #1e1e1e;
+  border-top: 1px solid #333;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+footer a {
+  color: #ffb347;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+.link {
+  color: #bac977;
+}
+
+.img-placeholder {
+    width: 100%;
+    height: 200px;
+    background: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+    color: #555;
+  }
+  .spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #ccc;
+  border-top: 4px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.image-container {
+  position: relative; /* watermark anchors to the image area */
+  display: block;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-container .watermark {
+  position: absolute;
+  bottom: 20px;
+  right: 10px;
+  opacity: 0.6;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: rgba(0,0,0,0.3);
+  padding: 3px 6px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.site-header {
+  padding: 20px 40px;
+  color: #f8f8f8;
+  border-bottom: 1px solid #444;
+}
+
+.header-flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.site-logo-block {
+  max-height: 160px;
+  width: auto;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  flex-shrink: 0;
+  margin-top: 10px;     /* space below top edge */
+  margin-left: 10px;    /* space from left edge */
+}
+
+.header-text {
+  flex-grow: 1;
+}
+
+.site-title {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  color: #f8f8f8;
+}
+
+.header-text p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.header-flex {
+  align-items: center; /* instead of flex-start */
+}
+
+@media (max-width: 768px) {
+  .header-flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .site-logo-block {
+    margin: 0 auto 15px auto;
+    max-height: 140px;
+  }
+
+  .header-text {
+    align-items: center;
+  }
+
+  .site-title {
+    font-size: 2rem;
+  }
+
+  .header-text p {
+    font-size: 0.95rem;
+  }
+}
+
+/* --- Mini carousel inside cards --- */
+.carousel-inner {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-slide {
+  display: none;
+}
+
+.carousel-slide.active {
+  display: block;
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.3);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 50%;
+}
+
+.carousel-btn:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+
+
+/* --- Centered top menu under header --- */
+.top-menu {
+  text-align: center;
+  margin-top: 0.6rem;
+}
+
+.top-menu .nav-link {
+  color: #ffb347;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05rem;
+  margin: 0 1rem;
+  transition: color 0.3s ease;
+}
+
+.top-menu .nav-link:hover {
+  color: #fff;
+}
+
+.archive-link {
+  color: #ffb347;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.archive-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.carousel-dots { display:flex; gap:6px; justify-content:center; margin:8px 0 0; }
+.carousel-dot { width:8px; height:8px; border-radius:50%; background:#666; border:none; cursor:pointer; }
+.carousel-dot.active { background:#ffb347; }
+
+
+
+
+/* --- Coming Soon card (subtle + centered) --- */
+.coming-soon { position: relative; overflow: hidden; }
+.coming-soon img {
+  width: 100%; height: auto; display: block;
+  filter: blur(8px) grayscale(20%);
+  transform: scale(1.04);
+}
+.coming-badge {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: rgba(255,255,255,.6);           /* more transparent */
+  text-shadow: 0 2px 10px rgba(0,0,0,.45);
+  font-size: clamp(14px, 4.5vw, 30px);   /* smaller */
+  pointer-events: none;
+}
+.comingsoon-card .photo-info em { color: #bbb; }
+
+
+
+.header-text p a.link {
+  margin: 0 4px;
+  white-space: nowrap;
+}
+
+
+main{max-width:980px;margin:auto;padding:24px} .chapter{background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:clamp(16px,4vw,36px);margin:24px 0;line-height:1.75} h2{color:#ffb347;margin-top:0;font-size:1.65rem} h3{color:#e0e0e0;margin-top:1.8em} a{color:#bac977;overflow-wrap:anywhere} .table-wrap{overflow-x:auto} table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem} th,td{padding:10px 12px;border-bottom:1px solid #444;text-align:left;vertical-align:top} th{background:#292929;color:#ffb347} figure{margin:24px 0;background:#121212;border:1px solid #444;border-radius:12px;padding:14px} svg{width:100%;height:auto;display:block} figcaption{font-size:.88rem;color:#bbb;margin-top:12px} .ref{color:#ffb347} blockquote{border-left:3px solid #bac977;padding-left:16px;color:#ddd} .top-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:10px} .top-menu .nav-link{margin:0} .kicker{letter-spacing:2px;text-transform:uppercase;color:#bac977} @media print{body,.chapter,figure,header,footer{background:white!important;color:#222!important} h2,h3,a,figcaption{color:#222!important} svg text{fill:#222} .chapter{border:0;padding:0} figure,table{break-inside:avoid} .top-menu{display:none} }
+main{max-width:820px;padding:clamp(16px,4vw,36px);line-height:1.8;font-size:1.06rem} main section{margin:0 0 42px;scroll-margin-top:20px} .summary{background:#1a1a1a;border:1px solid #444;border-left:4px solid #bac977;padding:20px 26px;border-radius:12px} .summary p{margin-bottom:0} h2{font-size:clamp(1.4rem,3.5vw,1.85rem);line-height:1.3;margin:1.5em 0 .7em} .summary h2{margin-top:0} .small,.citations,.sources{font-size:.88rem;color:#bbb} .citations a{text-decoration:none} .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}.stats div{background:#1e1e1e;border:1px solid #333;border-radius:12px;padding:15px}.stats strong{display:block;color:#ffb347;font-size:1.5rem}.stats span{font-size:.85rem;color:#bbb}.sources li{margin:.6em 0}.maplinks{font-size:.9rem}.site-title{max-width:850px;margin:10px auto;line-height:1.2}.deck{max-width:700px;margin:12px auto} @media print{.summary,.stats div{background:white;color:#222}.stats strong,.stats span,.small,.sources{color:#222}}</style></head><body><header class="site-header"><p class="kicker">Silhouette Lores · Bengal Heritage</p><h1 class="site-title">Why is Tribeni called Tribeni?</h1><p lang="bn">ত্রিবেণী, মুক্তবেণী এবং হারিয়ে যাওয়া নদীর ইতিহাস</p><p class="deck">The story of three rivers, a forgotten Jamuna and a once-thriving port.</p><p>6-minute read · History & geography</p><nav class="top-menu"><a class="nav-link" href="#name">The name</a><a class="nav-link" href="#today">The rivers</a><a class="nav-link" href="#saraswati">Saraswati</a><a class="nav-link" href="#jamuna">Jamuna’s history</a><a class="nav-link" href="#survives">Jamuna today</a><a class="nav-link" href="#sources">Sources</a></nav></header><main>
+<section class="summary"><h2>TL;DR</h2><p>Tribeni means three streams. Historically, the Ganga continued south while Saraswati branched west and Bengal’s Jamuna branched east. Unlike Prayagraj, where rivers unite, Tribeni was known as <em>Muktaveni</em> because they separated. Saraswati once supported the great port of Saptagram; today it is a narrow channel. Jamuna lost its connection to the Ganga between the nineteenth and early twentieth centuries, but parts survive as waterways and drainage channels. Kunti, although nearby, belongs historically to the Damodar system.</p></section>
+<section id="name"><h2>Why is Tribeni called Tribeni?</h2>
+<p>Stand on the banks of the Ganga at Tribeni in Hooghly today, and a question naturally arises: where are the three rivers that gave this town its name?</p>
+<p>The answer lies in a river landscape that has changed dramatically over centuries. The river we locally call <strong>Ganga (গঙ্গা)</strong> is geographically the Bhagirathi–Hooghly, a branch of the greater Ganga system. Historically, near Tribeni, two other rivers branched away from it: <strong>Saraswati (সরস্বতী)</strong> towards the west and <strong>Jamuna (যমুনা)</strong> towards the east. The Ganga itself continued south towards Kolkata.</p>
+<p>And here is the surprising part: this Jamuna was not the Himalayan Yamuna that meets the Ganga at Prayagraj. Bengal had its own river bearing that name. Historical records even identify it with a channel called Kanchrapara Khal. Its original connection to the Ganga is now lost, while parts of the river survive farther east. Saraswati, meanwhile, has become a narrow, severely diminished waterway.</p>
+<p>The name comes from Sanskrit: <em>tri</em> means three and <em>veni</em> means a braid. The <strong>Imperial Gazetteer of India (1908)</strong> associates the name with these three rivers. A <strong>University of Calcutta publication (1966)</strong> explicitly explains the derivation and the branching of the streams, citing the 1912 Hooghly district gazetteer. The <strong>State of Environment Report – West Bengal (2016)</strong> also identifies the three historical channels. The exact date when the town acquired its name is not known. <span class="citations"><a href="#ref1">[1]</a> <a href="#ref2">[2]</a> <a href="#ref5">[5]</a></span></p>
+<h2>Why Muktaveni, and not Yuktaveni?</h2><p>At Prayagraj, the Ganga and Himalayan Yamuna physically meet; Hindu tradition regards the invisible Saraswati as the third sacred river. This union is traditionally called <strong>Yuktaveni (যুক্তবেণী)</strong>, the joined braid. In Bengal, the historical streams separated instead. Hence <strong>Muktaveni (মুক্তবেণী)</strong>, the unbound braid.</p>
+<figure><svg aria-label="Figure 2. Conceptual comparison. *Saraswati at Prayagraj is a sacred river of religious tradition, not a third visible surface river." role="img" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow31" markerHeight="6" markerWidth="6" orient="auto" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><text fill="#eee" font-size="20" text-anchor="middle" x="175" y="25">Prayagraj — Yuktaveni</text><text fill="#eee" font-size="20" text-anchor="middle" x="525" y="25">Tribeni — Muktaveni</text><path d="M55 80 Q55 135 175 175" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M175 80 V175" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M295 80 Q295 135 175 175" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-dasharray="7 6" stroke-linecap="round" stroke-width="6"></path><path d="M175 175 V245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 80 V145" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 145 Q405 170 405 245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 145 V245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><path d="M525 145 Q645 170 645 245" fill="none" marker-end="url(#arrow31)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><text fill="#eee" font-size="15" text-anchor="middle" x="55" y="65">Yamuna</text><text fill="#eee" font-size="15" text-anchor="middle" x="175" y="65">Ganga</text><text fill="#eee" font-size="15" text-anchor="middle" x="295" y="65">Saraswati*</text><text fill="#eee" font-size="15" text-anchor="middle" x="525" y="65">Ganga</text><text fill="#eee" font-size="15" text-anchor="middle" x="175" y="270">Ganga</text><text fill="#eee" font-size="15" text-anchor="middle" x="405" y="270">Saraswati</text><text fill="#eee" font-size="15" text-anchor="middle" x="525" y="270">Ganga</text><text fill="#eee" font-size="15" text-anchor="middle" x="645" y="270">Jamuna</text><text fill="#eee" font-size="15" text-anchor="middle" x="175" y="300">Streams unite</text><text fill="#eee" font-size="15" text-anchor="middle" x="525" y="300">Streams separate</text><path d="M350 10 V310" stroke="#444"></path></svg><figcaption>Figure 2. Conceptual comparison. *Saraswati at Prayagraj is a sacred river of religious tradition, not a third visible surface river.</figcaption></figure>
+<p>Geographer Kalyan Rudra discusses this distinction in <em>Palaeochannels and Wetlands of the Southern Deltaic West Bengal</em> (2011). The <em>Indian Antiquary</em> (1921) also discusses the possibility that the Bengal rivers were named after the sacred rivers of Prayagraj. That is an interpretation, not proof of the original naming event. <span class="citations"><a href="#ref3">[3]</a> <a href="#ref4">[4]</a> <a href="#ref5">[5]</a> <a href="#ref7">[7]</a></span></p></section>
+<section id="today"><h2>What can we see today?</h2><p>Today the Ganga remains the dominant river. Saraswati branches near Tribeni’s Shashan Ghat, on the western bank, and its historical course rejoins the Ganga near Sankrail. The old Jamuna inlet was on the opposite bank, near Char Jadubati towards Kanchrapara. The two branches were not necessarily at the exact same point.</p>
+<p>There is also the <strong>Kunti (কুন্তী)</strong>, which joins the Ganga near Kuntighat, north of Tribeni. Could this be the third river? Historical records suggest otherwise. The <em>Imperial Gazetteer of India</em>, Volume IV, traces Kunti to an old Damodar channel near Salimabad in Bardhaman, known along its course by names including Kana Nadi and Magra Khal. Unlike Saraswati and Jamuna, Kunti flows <em>into</em> the Ganga rather than historically branching away from it. Its original hydraulic connection to the Damodar has not been established for the present day. <span class="citations"><a href="#ref5">[5]</a> <a href="#ref6">[6]</a> <a href="#ref8">[8]</a> <a href="#ref9">[9]</a> <a href="#ref10">[10]</a> <a href="#ref11">[11]</a></span></p>
+<figure><svg aria-label="Figure 2. Historical river network, schematic and not to scale. Green indicates Kunti entering Ganga; dashed blue indicates the lost Jamuna connection. Locations are approximate, not independently surveyed." role="img" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow23" markerHeight="6" markerWidth="6" orient="auto" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><path d="M350 25 Q380 100 350 155 Q320 220 350 290" fill="none" marker-end="url(#arrow23)" stroke="#69b8e8" stroke-linecap="round" stroke-width="15"></path><path d="M40 65 Q180 65 360 85" fill="none" stroke="#83c9a0" stroke-linecap="round" stroke-width="7"></path><path d="M355 140 Q500 145 650 210" fill="none" marker-end="url(#arrow23)" stroke="#69b8e8" stroke-dasharray="8 7" stroke-linecap="round" stroke-width="6"></path><path d="M340 190 Q180 220 45 275" fill="none" marker-end="url(#arrow23)" stroke="#69b8e8" stroke-linecap="round" stroke-width="7"></path><text fill="#eee" font-size="15" text-anchor="middle" x="350" y="18">Ganga</text><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="45">Kunti (from Damodar)</text><text fill="#eee" font-size="15" text-anchor="middle" x="445" y="78">Kuntighat</text><text fill="#eee" font-size="15" text-anchor="middle" x="470" y="125">Char Jadubati</text><text fill="#eee" font-size="15" text-anchor="middle" x="580" y="165">Jamuna (lost inlet)</text><text fill="#eee" font-size="15" text-anchor="middle" x="590" y="240">Towards Ichhamati</text><text fill="#eee" font-size="15" text-anchor="middle" x="275" y="180">Tribeni</text><text fill="#eee" font-size="15" text-anchor="middle" x="140" y="235">Saraswati</text><text fill="#eee" font-size="15" text-anchor="middle" x="140" y="300">Towards Saptagram</text><text fill="#eee" font-size="15" text-anchor="middle" x="440" y="290">Towards Kolkata</text><text fill="#eee" font-size="15" text-anchor="middle" x="660" y="30">N ↑</text></svg><figcaption>Figure 2. Historical river network, schematic and not to scale. Green indicates Kunti entering Ganga; dashed blue indicates the lost Jamuna connection. Locations are approximate, not independently surveyed.</figcaption></figure>
+<div class="maplinks"><a href="https://www.google.com/maps?q=23.019333,88.415389">Kunti junction</a> · <a href="https://www.google.com/maps?q=22.983111,88.401500">Saraswati inlet</a> · <a href="https://www.google.com/maps?q=22.990568,88.409563">Historical Jamuna inlet</a></div>
+<p class="small">Approximate locations, not surveyed coordinates. The North 24 Parganas natural heritage report, section 2.7, contains an annotated satellite image of the historical off-takes. <span class="citations"><a href="#ref6">[6]</a></span></p></section>
+<section id="saraswati"><h2>When Saraswati carried the trade of Bengal</h2><p>It is difficult to imagine the narrow Saraswati of today supporting an international port. Yet on its banks stood <strong>Saptagram (সপ্তগ্রাম), or Satgaon</strong>, a major commercial centre of medieval Bengal. Between the thirteenth and sixteenth centuries, merchants traded through this river network, including Portuguese traders who knew the port as <em>Porto Pequeno</em>.</p>
+<p>Being a branch of the Ganga did not mean Saraswati was necessarily small. It once carried enough water to support commercial navigation. By the mid-sixteenth century, however, navigational difficulties were evident. Larger vessels reportedly anchored downstream, with smaller boats carrying merchandise to Saptagram. Sedimentation and changing river courses contributed to the port’s decline and the shift of trade towards Hooghly.</p>
+<p>Abdul Motleb Shaikh’s 2020 paper, <em>The Port Town of Satgaon</em>, published in the <em>International Journal of Maritime History</em>, examines this prosperity and decline. James Rennell’s <em>Memoir of a Map of Hindoostan</em> (1788), as discussed in later geographical research, also describes the port’s sixteenth-century commerce. Its precise medieval river width and depth remain uncertain. <span class="citations"><a href="#ref12">[12]</a> <a href="#ref14">[14]</a></span></p></section>
+<section id="jamuna"><h2>The forgotten Jamuna: when did it disappear?</h2><p>Historical evidence for Bengal’s Jamuna is not limited to the name Tribeni. The archaeological publication <strong>Satgaon and Tribeni</strong>, archived by the Indira Gandhi National Centre for the Arts, identifies Jamuna as Kanchrapara Khal and locates its former inlet on the eastern bank of the Ganga, opposite the southern end of an island facing Tribeni. The river historically extended towards the Ichhamati near Charghat.</p>
+<p>The most revealing evidence comes from a scientific discussion of Kalyan Rudra’s 2014 <em>Geomorphology</em> paper, <em>Changing River Courses in the Western Part of the Ganga–Brahmaputra Delta</em>. Section 3.4.3 compares historical surveys to reconstruct the loss of the Jamuna’s original connection. <span class="citations"><a href="#ref13">[13]</a> <a href="#ref14">[14]</a></span></p>
+<div class="table-wrap"><table><tr><th>Date</th><th>Evidence</th></tr><tr><td>c. 1495</td><td>Bipradas Pipilai’s <em>Manasamangal</em>, cited in a later basin study, associates Jamuna with the medieval river landscape.</td></tr><tr><td>1767–1774</td><td>James Rennell’s survey records an already diminished channel.</td></tr><tr><td>1849–1855</td><td>Atlas of India, Map 121: last mapped connection identified in the research reviewed.</td></tr><tr><td>1917–1918</td><td>Survey of India, Map 79A08: original connection no longer present.</td></tr><tr><td>2019–2023</td><td>Modern reports document the degraded river and its lost inlet.</td></tr></table></div>
+<figure><svg aria-label="Figure 3. Conceptual reconstruction of Jamuna’s deterioration, not a reproduction of historical survey maps." role="img" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow74" markerHeight="6" markerWidth="6" orient="auto" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><g transform="translate(0,0)"><text fill="#eee" font-size="19" text-anchor="middle" x="115" y="25">Historical</text><path d="M65 55 Q90 115 65 170 Q40 220 65 260" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><text fill="#eee" font-size="13" text-anchor="middle" x="40" y="45">Ganga</text><text fill="#eee" font-size="13" text-anchor="middle" x="165" y="120">Jamuna</text><path d="M70 145 Q145 150 205 220" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="9"></path><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="295">Connected channel</text></g><g transform="translate(233,0)"><text fill="#eee" font-size="19" text-anchor="middle" x="115" y="25">1767–1855</text><path d="M65 55 Q90 115 65 170 Q40 220 65 260" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><text fill="#eee" font-size="13" text-anchor="middle" x="40" y="45">Ganga</text><text fill="#eee" font-size="13" text-anchor="middle" x="165" y="120">Jamuna</text><path d="M70 145 Q145 150 205 220" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="5"></path><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="295">Diminished channel</text></g><g transform="translate(466,0)"><text fill="#eee" font-size="19" text-anchor="middle" x="115" y="25">By 1918</text><path d="M65 55 Q90 115 65 170 Q40 220 65 260" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><text fill="#eee" font-size="13" text-anchor="middle" x="40" y="45">Ganga</text><text fill="#eee" font-size="13" text-anchor="middle" x="165" y="120">Jamuna</text><path d="M70 145 Q100 145 120 165" fill="none" stroke="#b5a18b" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="4"></path><path d="M130 175 Q170 190 205 220" fill="none" marker-end="url(#arrow74)" stroke="#69b8e8" stroke-linecap="round" stroke-width="4"></path><text fill="#eee" font-size="15" text-anchor="middle" x="115" y="295">Disconnected channel</text></g></svg><figcaption>Figure 3. Conceptual reconstruction of Jamuna’s deterioration, not a reproduction of historical survey maps.</figcaption></figure>
+<p>Thus, the published cartographic analysis places the disconnection between the 1849–1855 and 1917–1918 surveys. This is not an exact date of disappearance, nor proof that the river was fully navigable until 1855. The researchers associate the change with an abandoned Ganga meander and the formation of Baisar Bil, an oxbow lake. The date of Jamuna’s original formation remains uncertain. <span class="citations"><a href="#ref14">[14]</a> <a href="#ref15">[15]</a> <a href="#ref16">[16]</a> <a href="#ref17">[17]</a></span></p></section>
+<section id="survives"><h2>Jamuna still exists. But where does its water come from?</h2><p>Losing its inlet did not erase the entire river. The surviving Jamuna extends through parts of Nadia and North 24 Parganas as a degraded drainage system, with wetlands, fisheries, sedimented stretches and surviving channels towards the Ichhamati.</p>
+<p>The geographical study <em>Land Form and Channel Characteristics of Jamuna River Basin, West Bengal</em> reports a historical length of 60.59 km, with 10.69 km of the upper channel defunct and roughly 50 km of remaining drainage channel. These are study estimates, not fresh measurements. <span class="citations"><a href="#ref15">[15]</a></span></p>
+<div class="stats"><div><strong>60.59 km</strong><span>Reported historical length</span></div><div><strong>10.69 km</strong><span>Defunct upper course</span></div><div><strong>~50 km</strong><span>Remaining drainage channel</span></div></div>
+<p>Without direct inflow from the Ganga at Tribeni, the surviving system receives local rainfall, surface runoff and drainage from surrounding land and connected wetlands, including the Baisar Bil area. Downstream hydraulic or tidal influence is possible. The relative contributions are not quantified in the material reviewed, so it would be misleading to call the entire river exclusively rain-fed.</p>
+<figure><svg aria-label="Figure 4. Conceptual hydrological comparison, not a surveyed representation." role="img" viewBox="0 0 700 335" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow86" markerHeight="6" markerWidth="6" orient="auto" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#69b8e8"></path></marker></defs><text fill="#eee" font-size="20" text-anchor="middle" x="350" y="22">Historical system</text><path d="M70 45 V140" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><path d="M70 90 C180 45 250 135 350 90 S520 60 630 100" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="8"></path><path d="M630 45 V140" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="12"></path><text fill="#eee" font-size="15" text-anchor="middle" x="70" y="38">Ganga</text><text fill="#eee" font-size="15" text-anchor="middle" x="350" y="62">Jamuna</text><text fill="#eee" font-size="15" text-anchor="middle" x="630" y="38">Ichhamati</text><text fill="#eee" font-size="15" text-anchor="middle" x="350" y="140">Direct connection to Ganga</text><path d="M20 160 H680" stroke="#555"></path><text fill="#eee" font-size="20" text-anchor="middle" x="350" y="190">Surviving system</text><path d="M70 215 V310" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="13"></path><path d="M80 260 H155" fill="none" stroke="#b5a18b" stroke-dasharray="7 6" stroke-linecap="round" stroke-width="4"></path><ellipse cx="180" cy="260" fill="#69b8e8" rx="22" ry="12"></ellipse><path d="M202 260 C300 300 350 220 450 260 S560 240 630 280" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="4"></path><path d="M630 215 V310" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-linecap="round" stroke-width="12"></path><text fill="#eee" font-size="15" text-anchor="middle" x="70" y="207">Ganga</text><text fill="#eee" font-size="15" text-anchor="middle" x="120" y="290">Lost inlet</text><text fill="#eee" font-size="15" text-anchor="middle" x="180" y="240">Wetland</text><text fill="#eee" font-size="15" text-anchor="middle" x="630" y="207">Ichhamati</text><text fill="#eee" font-size="15" text-anchor="middle" x="430" y="310">Surviving Jamuna</text><text fill="#eee" font-size="15" text-anchor="middle" x="390" y="210">Rainfall / runoff</text><path d="M320 220 V245" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="2"></path><path d="M390 220 V245" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="2"></path><path d="M460 220 V245" fill="none" marker-end="url(#arrow86)" stroke="#69b8e8" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="2"></path></svg><figcaption>Figure 4. Conceptual hydrological comparison, not a surveyed representation.</figcaption></figure>
+<p>Two modern reports are especially useful. The <strong>World Bank’s 2019 <em>Inventory of Freshwater Resources in the Sundarbans Landscape, Limited to the Part of Landscape Located in India</em></strong> documents historical channels and their deterioration through remote sensing. Figure 15 is identified in the earlier research notes as showing the historical Jamuna inlet. The <strong>2023 <em>River Restoration in the Indian Sundarbans</em></strong> report, section 2.1.2, explicitly describes Jamuna as disconnected from the Ganga and documents its severely narrowed channel. It suggests a former width of around 200 metres, an interpretation rather than a historical measurement. <span class="citations"><a href="#ref16">[16]</a> <a href="#ref17">[17]</a></span></p>
+<p><a href="https://documents1.worldbank.org/curated/en/328371562736987775/pdf/Inventory-of-Freshwater-Resources-in-the-Sundarbans-Landscape-Limited-to-the-part-of-LandscapeLocated-in-India.pdf#page=52">World Bank report — satellite imagery (PDF page 52)</a> · <a href="https://projects.rvo.nl/sites/default/files/rvo_website_content/opendata/iati/PVW/PVW522IN08_01.pdf#page=11">2023 restoration report — section 2.1.2</a></p></section>
+<section id="end"><h2>A name that outlived its rivers</h2><p>Tribeni’s name preserves a geography that is no longer visible in its original form. Saraswati lost much of its former strength, Jamuna lost its inlet, and the Ganga continued flowing south. The three streams remain part of the town’s historical identity, even though the landscape has changed.</p><blockquote lang="bn">ত্রিবেণীর নাম আজও রয়ে গেছে। কিন্তু যে তিনটি নদীকে কেন্দ্র করে সেই নামের উৎপত্তি, সময়ের সঙ্গে বদলে গেছে তাদের ভূগোল।</blockquote></section>
+<section id="sources" class="sources"><h2>Sources & further reading</h2><ol><li id="ref1" value="1"><a href="https://www.burmalibrary.org/sites/burmalibrary.org/files/obl/docs21/Imperial_Gazetteer_of_India-Vol.24-1908-tu.pdf#page=31" target="_blank" rel="noopener">Imperial Gazetteer of India, Vol. XXIV (1908), printed p. 25</a></li><li id="ref2" value="2"><a href="https://www.caluniv.ac.in/academic/Linguistics/DJ-Vol-6-1966.pdf#page=297" target="_blank" rel="noopener">University of Calcutta archival publication (1966), PDF p. 297</a></li><li id="ref3" value="3"><a href="https://jainqq.org/booktext/Indian_Antiquary_Vol_50/032542" target="_blank" rel="noopener">The Indian Antiquary, Vol. 50 (1921)</a></li><li id="ref4" value="4"><a href="https://www.scribd.com/document/772426677/Rudra-2011-Palaeochannels-and-Wetlands-of-the-Sn-Deltaic-WB-MKB-Vol" target="_blank" rel="noopener">Kalyan Rudra, Palaeochannels and Wetlands of the Southern Deltaic West Bengal (2011)</a></li><li id="ref5" value="5"><a href="https://www.wbpcb.gov.in/writereaddata/files/SOE_Report_2016_1.pdf#page=69" target="_blank" rel="noopener">State of Environment Report – West Bengal (2016), printed p. 17</a></li><li id="ref6" value="6"><a href="https://gyanganga.ai/admin/fileupload/North%2024%20Parganas%20NH.pdf#page=32" target="_blank" rel="noopener">Natural Heritage Documentation — North 24 Parganas, §2.7, printed p. 15</a></li><li id="ref7" value="7"><a href="https://ora.ox.ac.uk/objects/uuid%3A690a2734-2493-4e1d-b551-d391bec4b0a5/files/md1107c9587a6093fd600427ea96bf399#page=84" target="_blank" rel="noopener">University of Oxford Research Archive, PDF p. 84</a></li><li id="ref8" value="8"><a href="https://bombayhighcourt.gov.in/bhc/libweb/archive/ImperialGazetteerofIndia/ImperialGazofIndiaVol4.pdf#page=111" target="_blank" rel="noopener">Imperial Gazetteer of India, Vol. IV, printed p. 106</a></li><li id="ref9" value="9"><a href="https://www.scribd.com/document/769453156/44369-1961-HOO" target="_blank" rel="noopener">Hooghly District Census Handbook (1961), §6.9</a></li><li id="ref10" value="10"><a href="https://ignca.gov.in/Asi_data/31271.pdf#page=121" target="_blank" rel="noopener">Bengal: Past & Present, printed p. 369</a></li><li id="ref11" value="11"><a href="https://dmm.gov.in/pdfs/DSR/DSR_Hooghly.pdf#page=61" target="_blank" rel="noopener">District Survey Report — Hooghly</a></li><li id="ref12" value="12"><a href="https://doi.org/10.1177/0843871419900618" target="_blank" rel="noopener">Abdul Motleb Shaikh (2020), The Port Town of Satgaon: A Case Study of Its Prosperity and Decline under the Sultanate of Bengal (13th to 16th Century), International Journal of Maritime History 32(1)</a></li><li id="ref13" value="13"><a href="https://ignca.gov.in/Asi_data/31273.pdf#page=30" target="_blank" rel="noopener">Satgaon and Tribeni, IGNCA archive, printed p. 21</a></li><li id="ref14" value="14"><a href="https://www.academia.edu/89413298/Discussion_%CA%BBChanging_river_courses_in_the_western_part_of_the_Ganga_Brahmaputra_delta_by_Kalyan_Rudra_2014_Geomorphology_227_87_100" target="_blank" rel="noopener">Discussion: Changing river courses in the western part of the Ganga–Brahmaputra delta, §3.4.3</a></li><li id="ref15" value="15"><a href="https://www.academia.edu/5891079/LAND_FORM_AND_CHANNEL_CHARACTERISTICS_OF_JAMUNA_RIVER_BASIN_WEST_BENGAL" target="_blank" rel="noopener">Land Form and Channel Characteristics of Jamuna River Basin, West Bengal</a></li><li id="ref16" value="16"><a href="https://documents1.worldbank.org/curated/en/328371562736987775/pdf/Inventory-of-Freshwater-Resources-in-the-Sundarbans-Landscape-Limited-to-the-part-of-LandscapeLocated-in-India.pdf" target="_blank" rel="noopener">World Bank (2019), Inventory of Freshwater Resources in the Sundarbans Landscape, Limited to the Part of Landscape Located in India</a></li><li id="ref17" value="17"><a href="https://projects.rvo.nl/sites/default/files/rvo_website_content/opendata/iati/PVW/PVW522IN08_01.pdf#page=11" target="_blank" rel="noopener">River Restoration in the Indian Sundarbans (13 September 2023), report 11208997-000-ZKS-0002, §2.1.2</a></li></ol><p class="small">Research note: This blog condenses the previous research article. Original historical maps and linked reports have not been freshly verified for this revision. Dates of disconnection are based on published map interpretations, and diagrams are conceptual rather than surveyed maps. Present conditions refer to published studies, not a new field survey.</p></section></main><footer>Silhouette Lores · <a href="https://www.instagram.com/silhouettelores/">Instagram</a> · <a href="https://www.facebook.com/silhouettelores">Facebook</a> · <a href="https://www.youtube.com/@sillores">YouTube</a></footer></body></html>
